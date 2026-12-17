@@ -1,0 +1,37 @@
+streamlit>=1.39.0
+supabase>=2.4.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+Pillow>=10.0.0
+streamlit-geolocation>=0.0.10
+streamlit-folium>=0.20.0
+folium>=0.16.0
+pyarrow>=14.0.0
+langdetect>=1.0.9
+langchain>=0.2.0
+langchain-groq>=0.1.0
+langgraph>=0.1.0
+groq>=0.9.0
+
+AGRIAGENT IMAGE INPUT UPDATE
+
+Files:
+1. auth_app.py
+2. tools/image_analysis.py
+
+How to apply:
+- Keep a backup of your current auth_app.py.
+- Replace the project's auth_app.py with the supplied auth_app.py.
+- Copy image_analysis.py into the project's tools folder.
+- Do not replace profile_app.py, authentication.py, supabase_client.py, or .env.
+- Your existing .env must continue to contain GROQ_API_KEY. Do not share it.
+- Pillow and groq are already included in the project's requirements.txt.
+
+Run from the project folder with the agriagent environment activated:
+streamlit run auth_app.py
+
+The new Crop image tab accepts JPG, JPEG, PNG and WEBP images. It uses Groq's
+Qwen vision model for a preliminary visual assessment. It does not make a
+confirmed diagnosis and is not yet connected to the Supervisor Agent.
